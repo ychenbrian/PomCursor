@@ -41,8 +41,22 @@ Tracked spells and layout are saved per character, the language for all characte
 
 ## Translations
 
-All texts are in `Locales.lua`. Corrections and new languages are welcome.
+All texts are in [Locales.lua](Locales.lua). Corrections and new languages are welcome.
+
+## Development
+
+This repository is the addon folder itself. Clone it into `Interface/AddOns` as
+`PomCursor`, and type `/reload` in game after changing a Lua file. Restart the game
+after changing the `.toc` file.
+
+- `PomCursor.lua`: tracking, icons and the settings page
+- `Locales.lua`: all texts
+
+When reporting a bug, please include your game version, class, the spell, and any
+Lua error text (`/console scriptErrors 1` shows errors).
 
 ## License
 
-MIT, see `LICENSE.txt`.
+MIT, see [LICENSE](LICENSE).
+
+See the [changelog](CHANGELOG.md) for what is new.

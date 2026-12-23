@@ -3,6 +3,7 @@
 ## Notes: Cooldown icons next to the cursor. Configure in Options > AddOns, or type /pom
 ## Notes-zhCN: 在鼠标旁显示技能冷却图标。在 选项 > 插件 中设置，或输入 /pom
 ## Notes-zhTW: 在滑鼠旁顯示技能冷卻圖示。在 選項 > 插件 中設定，或輸入 /pom
+## Author: CY
 ## Version: 3.1
 ## IconTexture: Interface\Icons\Spell_Holy_PrayerOfMendingtga
 ## Category: Combat

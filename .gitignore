@@ -1,0 +1,4 @@
+# Release zips: attach them to a GitHub release instead of committing them
+dist/
+
+.DS_Store
