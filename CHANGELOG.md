@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.2
+- Fixed Penance and similar spells showing as ready right after the cast. This affected
+  many spells that trigger extra hits with the same name.
+- New option: a separate spell list for each talent set, switched automatically.
+- Each tracked spell can have its own "show before ready" time.
+- New option: a ring around the cursor that shows your mana, rage or energy, with
+  adjustable size and thickness.
+
 ## 3.1
 - Add spells directly from a spellbook menu.
 - New settings: how early icons appear, and hiding them some seconds after ready.

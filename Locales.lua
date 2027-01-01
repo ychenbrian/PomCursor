@@ -50,6 +50,12 @@ T.enUS = {
     PICK = "Add from spellbook",
     NO_CHOICES = "No more spells with a cooldown",
     WELCOME = "Type /pom to choose which cooldowns to show next to your cursor.",
+    RING = "Show resource ring",
+    RING_SIZE = "Ring size",
+    RING_STROKE = "Ring thickness",
+    SPLIT = "Separate list per talent set",
+    SPELLS_SET = "Tracked spells (talent set %d)",
+    COL_PREVIEW = "Show before (s)",
 }
 
 T.deDE = {
@@ -83,6 +89,12 @@ T.deDE = {
     PICK = "Aus Zauberbuch hinzufügen",
     NO_CHOICES = "Keine weiteren Zauber mit Abklingzeit",
     WELCOME = "Gib /pom ein, um auszuwählen, welche Abklingzeiten am Mauszeiger erscheinen.",
+    RING = "Ressourcenring anzeigen",
+    RING_SIZE = "Ringgröße",
+    RING_STROKE = "Ringdicke",
+    SPLIT = "Eigene Liste je Talentset",
+    SPELLS_SET = "Überwachte Zauber (Talentset %d)",
+    COL_PREVIEW = "Vorher zeigen (s)",
 }
 
 T.esES = {
@@ -116,6 +128,12 @@ T.esES = {
     PICK = "Añadir del libro de hechizos",
     NO_CHOICES = "No hay más hechizos con reutilización",
     WELCOME = "Escribe /pom para elegir qué tiempos de reutilización mostrar junto al cursor.",
+    RING = "Mostrar anillo de recurso",
+    RING_SIZE = "Tamaño del anillo",
+    RING_STROKE = "Grosor del anillo",
+    SPLIT = "Lista por grupo de talentos",
+    SPELLS_SET = "Hechizos vigilados (talentos %d)",
+    COL_PREVIEW = "Mostrar antes (s)",
 }
 
 T.frFR = {
@@ -149,6 +167,12 @@ T.frFR = {
     PICK = "Ajouter depuis le grimoire",
     NO_CHOICES = "Aucun autre sort avec recharge",
     WELCOME = "Tapez /pom pour choisir les temps de recharge à afficher près du curseur.",
+    RING = "Afficher l'anneau de ressource",
+    RING_SIZE = "Taille de l'anneau",
+    RING_STROKE = "Épaisseur de l'anneau",
+    SPLIT = "Liste par jeu de talents",
+    SPELLS_SET = "Sorts suivis (talents %d)",
+    COL_PREVIEW = "Afficher avant (s)",
 }
 
 T.ptBR = {
@@ -182,6 +206,12 @@ T.ptBR = {
     PICK = "Adicionar do grimório",
     NO_CHOICES = "Não há mais feitiços com recarga",
     WELCOME = "Digite /pom para escolher quais recargas mostrar ao lado do cursor.",
+    RING = "Mostrar anel de recurso",
+    RING_SIZE = "Tamanho do anel",
+    RING_STROKE = "Espessura do anel",
+    SPLIT = "Lista por grupo de talentos",
+    SPELLS_SET = "Feitiços monitorados (talentos %d)",
+    COL_PREVIEW = "Mostrar antes (s)",
 }
 
 T.ruRU = {
@@ -215,6 +245,12 @@ T.ruRU = {
     PICK = "Добавить из книги заклинаний",
     NO_CHOICES = "Больше нет заклинаний с восстановлением",
     WELCOME = "Введите /pom, чтобы выбрать, что показывать рядом с курсором.",
+    RING = "Показывать кольцо ресурса",
+    RING_SIZE = "Размер кольца",
+    RING_STROKE = "Толщина кольца",
+    SPLIT = "Свой список для талантов",
+    SPELLS_SET = "Заклинания (набор талантов %d)",
+    COL_PREVIEW = "Показ до (с)",
 }
 
 T.koKR = {
@@ -248,6 +284,12 @@ T.koKR = {
     PICK = "주문책에서 추가",
     NO_CHOICES = "재사용 대기시간이 있는 주문이 더 없습니다",
     WELCOME = "/pom 을 입력하여 커서 옆에 표시할 재사용 대기시간을 선택하세요.",
+    RING = "자원 고리 표시",
+    RING_SIZE = "고리 크기",
+    RING_STROKE = "고리 두께",
+    SPLIT = "특성별로 목록 분리",
+    SPELLS_SET = "추적 중인 주문 (특성 %d)",
+    COL_PREVIEW = "미리 표시 (초)",
 }
 
 T.zhCN = {
@@ -281,6 +323,12 @@ T.zhCN = {
     PICK = "从法术书添加",
     NO_CHOICES = "没有其他带 cd 的技能",
     WELCOME = "输入 /pom 选择要在鼠标旁显示的技能冷却。",
+    RING = "显示能量环",
+    RING_SIZE = "能量环大小",
+    RING_STROKE = "能量环粗细",
+    SPLIT = "每套天赋使用独立列表",
+    SPELLS_SET = "监控的技能（天赋 %d）",
+    COL_PREVIEW = "提前显示（秒）",
 }
 
 T.zhTW = {
@@ -314,6 +362,12 @@ T.zhTW = {
     PICK = "從法術書新增",
     NO_CHOICES = "沒有其他有冷卻時間的技能",
     WELCOME = "輸入 /pom 選擇要在滑鼠旁顯示的技能冷卻。",
+    RING = "顯示能量環",
+    RING_SIZE = "能量環大小",
+    RING_STROKE = "能量環粗細",
+    SPLIT = "每套天賦使用獨立列表",
+    SPELLS_SET = "監控的技能（天賦 %d）",
+    COL_PREVIEW = "提前顯示（秒）",
 }
 
 local active = T.enUS
